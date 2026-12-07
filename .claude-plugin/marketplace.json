@@ -147,8 +147,8 @@
     {
       "name": "modelos-proceso-civil-espana",
       "source": "./plugins/modelos-proceso-civil-espana",
-      "description": "Escritos del proceso civil (LO 1/2025) · España (343 formularios). Sirve para los escritos del proceso civil (LEC y LO 1/2025): demandas y contestaciones, encabezamientos ante las Secciones del Tribunal de Instancia, audiencia previa y vista, proposición de prueba, conclusiones, suspensión, recusación y el resto de escritos de trámite. Requiere Jurisprudenciator.",
-      "version": "1.0.0",
+      "description": "Escritos del proceso civil (LO 1/2025) (parte 1 de 8) · España (25 formularios). Sirve para los escritos del proceso civil (LEC y LO 1/2025): demandas y contestaciones, encabezamientos ante las Secciones del Tribunal de Instancia, audiencia previa y vista, proposición de prueba, conclusiones, suspensión, recusación y el resto de escritos de trámite. Requiere Jurisprudenciator.",
+      "version": "1.1.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",
